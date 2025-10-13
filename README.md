@@ -1,26 +1,33 @@
-<h1 align="center">Hi 👋, I'm Saroj Bata(Mr.bata)</h1>
-<h3 align="center">A passionate FullStack developer from Nepal</h3>
+# 👋 Hi, I'm Saroj Bata!
 
-- 🔭 I’m currently working on [Astrapi Travels and Tours](hhttps://travelsandtours-lovat.vercel.app/)
+I'm a passionate **Next.js Full Stack Developer** and **MERN Stack Developer**, currently a student who loves building scalable web applications and exploring new technologies.
 
-- 🌱 I’m currently learning **Spring Boot Framework**
+## 🚀 About Me
 
-- 👨‍💻 All of my projects are available at [https://www.sarojbata.com.np/](https://www.sarojbata.com.np/)
+- 🔭 I specialize in **Next.js, React, MERN stack, Prisma, MySQL, MongoDB, Tailwind CSS, and JavaScript**.
+- 🌱 Always eager to learn new things and expand my skill set.
+- 👨‍💻 Check out my portfolio: [sarojbata.com.np](https://sarojbata.com.np)
+- 📬 Reach me via [LinkedIn](https://www.linkedin.com/in/saroj-bata-batacraft-027011269/?trk=org-employees&originalSubdomain=np) or email: batasaroj772@gmail.com
 
-- 💬 Ask me about **react, MERN stack, Nextjs, MySQL. JS**
+## 🛠️ Skills
 
-- 📫 How to reach me **batasaroj772@gmail.com**
+![Next.js](https://img.shields.io/badge/-Next.js-black?logo=next.js)
+![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black)
+![MERN](https://img.shields.io/badge/-MERN-3fa037?logo=react)
+![Prisma](https://img.shields.io/badge/-Prisma-2D3748?logo=prisma)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-38B2AC?logo=tailwind-css&logoColor=white)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+## 📈 Stats
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.framer.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+![Saroj Bata's GitHub Stats](https://github-readme-stats.vercel.app/api?username=mrbata-dev&show_icons=true&hide_title=true&theme=radical)
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/Mr.bata"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="Mr.bata" /></a></p><br><br>
+## ✨ Fun Fact
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mrbata-dev&show_icons=true&locale=en&layout=compact" alt="mrbata-dev" /></p>
+> "Innovation is born from curiosity. I'm always exploring new technologies and building something awesome!"
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mrbata-dev&show_icons=true&locale=en" alt="mrbata-dev" /></p>
+---
+
+Thanks for visiting! Feel free to connect or reach out — I’m always open to new opportunities and collaborations.
