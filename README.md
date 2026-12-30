@@ -1,33 +1,32 @@
-# 👋 Hi, I'm Saroj Bata!
+<div align="center">
 
-I'm a passionate **Next.js Full Stack Developer** and **MERN Stack Developer**, currently a student who loves building scalable web applications and exploring new technologies.
+<img src="hero.svg?v=1" width="100%" alt="Saroj Bata, also known as MR.Bata. Frontend and Full-Stack Developer, available for freelance." />
 
-## 🚀 About Me
+<img src="about-life.svg?v=1" width="100%" alt="What I build: live collaboration, maps and e-signatures. Story arcs from 2022 to 2026." />
 
-- 🔭 I specialize in **Next.js, React, MERN stack, Prisma, MySQL, MongoDB, Tailwind CSS, and JavaScript**.
-- 🌱 Always eager to learn new things and expand my skill set.
-- 👨‍💻 Check out my portfolio: [sarojbata.com.np](https://sarojbata.com.np)
-- 📬 Reach me via [LinkedIn](https://www.linkedin.com/in/saroj-bata-batacraft-027011269/?trk=org-employees&originalSubdomain=np) or email: batasaroj772@gmail.com
+<img src="stack.svg?v=1" width="100%" alt="Tech stack: Next.js, React, TypeScript, JavaScript, Tailwind, Node.js, Express, NestJS, MongoDB, MySQL, PostgreSQL, Prisma, Git, Python." />
 
-## 🛠️ Skills
+<img src="id-dashboard.svg?v=1" width="100%" alt="Shinobi ID badge and mission log with public repo stats." />
 
-![Next.js](https://img.shields.io/badge/-Next.js-black?logo=next.js)
-![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black)
-![MERN](https://img.shields.io/badge/-MERN-3fa037?logo=react)
-![Prisma](https://img.shields.io/badge/-Prisma-2D3748?logo=prisma)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-38B2AC?logo=tailwind-css&logoColor=white)
+</div>
 
-## 📈 Stats
+## 📜 Mission scrolls
 
-![Saroj Bata's GitHub Stats](https://github-readme-stats.vercel.app/api?username=mrbata-dev&show_icons=true&hide_title=true&theme=radical)
+| Mission | What it is | Built with | Go |
+| :-- | :-- | :-- | :-- |
+| **TrekAtlas** | Map-first way to discover Nepal: destinations, directions and hiking routes | Next.js, Prisma, PostgreSQL, MapLibre | [Live](https://trekatlas.vercel.app) · [Code](https://github.com/mrbata-dev/treak-atlas) |
+| **SignFlow** | E-signature platform: upload a document, place fields, sign by email link | Next.js, NestJS, Prisma, Redis | [Code](https://github.com/mrbata-dev/sign-flow) |
+| **AI Research Assistant** | Research assistant app built around local LLMs | Next.js, LangChain, LanceDB, Ollama | [Code](https://github.com/mrbata-dev/ai-research-assistant) |
+| **Product Stock** | Product and stock app | TypeScript | [Live](https://product-stock.vercel.app) · [Code](https://github.com/mrbata-dev/Product-Stock) |
 
-## ✨ Fun Fact
+## 🏯 The village my commits built
 
-> "Innovation is born from curiosity. I'm always exploring new technologies and building something awesome!"
+<div align="center">
 
----
+<img src="profile-3d-contrib/profile-night-view.svg?v=1" width="100%" alt="My GitHub contributions as a 3D night city, refreshed daily" />
 
-Thanks for visiting! Feel free to connect or reach out — I’m always open to new opportunities and collaborations.
+<a href="https://sarojbata.com.np"><img src="connect.svg?v=1" width="100%" alt="Join the squad: portfolio, LinkedIn and email" /></a>
+
+**[Portfolio](https://sarojbata.com.np)** · **[LinkedIn](https://www.linkedin.com/in/saroj-bata-batacraft-027011269/)** · **[Email](mailto:batasaroj772@gmail.com)**
+
+</div>
