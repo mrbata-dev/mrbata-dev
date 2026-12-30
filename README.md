@@ -1,23 +1,23 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="banner-light.svg?v=1" />
-  <img src="banner.svg?v=1" width="100%" alt="Saroj Bata, also known as MR.Bata. Frontend and Full-Stack Developer, available for freelance." />
+  <source media="(prefers-color-scheme: light)" srcset="banner-light.svg?v=2" />
+  <img src="banner.svg?v=2" width="100%" alt="Saroj Bata, also known as MR.Bata. Frontend and Full-Stack Developer, available for freelance." />
 </picture>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-ff6a2b?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sarojbata.com.np)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-d7263d?style=for-the-badge)](https://www.linkedin.com/in/saroj-bata-batacraft-027011269/)
-[![Email](https://img.shields.io/badge/Email-17141a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:batasaroj772@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ff8a5c?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sarojbata.com.np)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-f0525f?style=for-the-badge)](https://www.linkedin.com/in/saroj-bata-batacraft-027011269/)
+[![Email](https://img.shields.io/badge/Email-0f232c?style=for-the-badge&logo=gmail&logoColor=white)](mailto:batasaroj772@gmail.com)
 
-<img src="arcs.svg?v=1" width="100%" alt="Story arcs: First Ink, Trial Gates, Long Road and Summit Duel, 2022 to 2026." />
+<img src="arcs.svg?v=2" width="100%" alt="Story arcs: First Ink, Trial Gates, Long Road and Summit Duel, 2022 to 2026." />
 
-<img src="stack.svg?v=2" width="100%" alt="Tech stack: Next.js, React, TypeScript, JavaScript, Tailwind, Node.js, Express, NestJS, MongoDB, MySQL, PostgreSQL, Prisma, Git, Python." />
+<img src="stack.svg?v=3" width="100%" alt="Tech stack: Next.js, React, TypeScript, JavaScript, Tailwind, Node.js, Express, NestJS, MongoDB, MySQL, PostgreSQL, Prisma, Git, Python." />
 
-<img src="lanyard.svg?v=1" width="44%" alt="Swinging ninja registry badge for Saroj Bata" />
+<img src="lanyard.svg?v=2" width="44%" alt="Swinging ninja registry badge for Saroj Bata" />
 
-<img src="stats.svg?v=1" width="49%" alt="GitHub stats" /> <img src="langs.svg?v=1" width="49%" alt="Public repos by main language" />
+<img src="stats.svg?v=2" width="49%" alt="GitHub stats" /> <img src="langs.svg?v=2" width="49%" alt="Public repos by main language" />
 
-<img src="trophies.svg?v=1" width="100%" alt="Trophies" />
+<img src="trophies.svg?v=2" width="100%" alt="Trophies" />
 
 </div>
 
